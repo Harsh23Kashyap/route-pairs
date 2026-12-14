@@ -1,0 +1,3255 @@
+{
+  "kind": "Historical source inventory for abstract owned-system test planning; not new security observations",
+  "source_sha256": {
+    "access-route-discovery.csv": "9ed1be45b70b5ddbe4229cd8e96bca9db44a8c5b555655f3d5cb83dc50d975b7",
+    "ongoing-access-testing.csv": "942cca009d8510602b9fcb1d60fbf0b45e1efc3503aecc65ae8632296e809c36"
+  },
+  "services": [
+    {
+      "service": "google.com",
+      "routes": [
+        {
+          "id": "D001",
+          "source_record": 1,
+          "service": "google.com",
+          "type": "AR11",
+          "raw_route": "Old password",
+          "raw_paper_route": "Old password"
+        },
+        {
+          "id": "D002",
+          "source_record": 2,
+          "service": "google.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D003",
+          "source_record": 3,
+          "service": "google.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        },
+        {
+          "id": "D005",
+          "source_record": 5,
+          "service": "google.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D006",
+          "source_record": 6,
+          "service": "google.com",
+          "type": "AR4",
+          "raw_route": "1 time challenge to external device",
+          "raw_paper_route": "1 time challenge to external device"
+        }
+      ]
+    },
+    {
+      "service": "microsoft.com",
+      "routes": [
+        {
+          "id": "D007",
+          "source_record": 7,
+          "service": "microsoft.com",
+          "type": "AR4",
+          "raw_route": "1 time challenge to external device",
+          "raw_paper_route": "1 time challenge to external device"
+        },
+        {
+          "id": "D008",
+          "source_record": 8,
+          "service": "microsoft.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D009",
+          "source_record": 9,
+          "service": "microsoft.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D010",
+          "source_record": 10,
+          "service": "microsoft.com",
+          "type": "AR10",
+          "raw_route": "Recovery Code",
+          "raw_paper_route": "Recovery Code"
+        },
+        {
+          "id": "D012",
+          "source_record": 12,
+          "service": "microsoft.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D013",
+          "source_record": 13,
+          "service": "microsoft.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        }
+      ]
+    },
+    {
+      "service": "apple.com",
+      "routes": [
+        {
+          "id": "D016",
+          "source_record": 16,
+          "service": "apple.com",
+          "type": "AR4",
+          "raw_route": "1 time challenge to external device",
+          "raw_paper_route": "1 time challenge to external device"
+        },
+        {
+          "id": "D017",
+          "source_record": 17,
+          "service": "apple.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to trusted phone number",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D018",
+          "source_record": 18,
+          "service": "apple.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D019",
+          "source_record": 19,
+          "service": "apple.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        },
+        {
+          "id": "D020",
+          "source_record": 20,
+          "service": "apple.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        }
+      ]
+    },
+    {
+      "service": "facebook.com",
+      "routes": [
+        {
+          "id": "D021",
+          "source_record": 21,
+          "service": "facebook.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D022",
+          "source_record": 22,
+          "service": "facebook.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D023",
+          "source_record": 23,
+          "service": "facebook.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D024",
+          "source_record": 24,
+          "service": "facebook.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        }
+      ]
+    },
+    {
+      "service": "twitter.com",
+      "routes": [
+        {
+          "id": "D026",
+          "source_record": 26,
+          "service": "twitter.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D027",
+          "source_record": 27,
+          "service": "twitter.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D028",
+          "source_record": 28,
+          "service": "twitter.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D029",
+          "source_record": 29,
+          "service": "twitter.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        }
+      ]
+    },
+    {
+      "service": "instagram.com",
+      "routes": [
+        {
+          "id": "D033",
+          "source_record": 33,
+          "service": "instagram.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D034",
+          "source_record": 34,
+          "service": "instagram.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D035",
+          "source_record": 35,
+          "service": "instagram.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        },
+        {
+          "id": "D036",
+          "source_record": 36,
+          "service": "instagram.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        }
+      ]
+    },
+    {
+      "service": "cloudflare.com",
+      "routes": [
+        {
+          "id": "D038",
+          "source_record": 38,
+          "service": "cloudflare.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D039",
+          "source_record": 39,
+          "service": "cloudflare.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        }
+      ]
+    },
+    {
+      "service": "linkedin.com",
+      "routes": [
+        {
+          "id": "D040",
+          "source_record": 40,
+          "service": "linkedin.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D041",
+          "source_record": 41,
+          "service": "linkedin.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D042",
+          "source_record": 42,
+          "service": "linkedin.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D043",
+          "source_record": 43,
+          "service": "linkedin.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D044",
+          "source_record": 44,
+          "service": "linkedin.com",
+          "type": "AR7",
+          "raw_route": "SSO access with alternate contact",
+          "raw_paper_route": "SSO access with alternate contact"
+        },
+        {
+          "id": "D045",
+          "source_record": 45,
+          "service": "linkedin.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        }
+      ]
+    },
+    {
+      "service": "github.com",
+      "routes": [
+        {
+          "id": "D048",
+          "source_record": 48,
+          "service": "github.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D049",
+          "source_record": 49,
+          "service": "github.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D050",
+          "source_record": 50,
+          "service": "github.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D051",
+          "source_record": 51,
+          "service": "github.com",
+          "type": "AR7",
+          "raw_route": "SSO access with alternate contact",
+          "raw_paper_route": "SSO access with alternate contact"
+        },
+        {
+          "id": "D052",
+          "source_record": 52,
+          "service": "github.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        },
+        {
+          "id": "D053",
+          "source_record": 53,
+          "service": "github.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        }
+      ]
+    },
+    {
+      "service": "fastly.net",
+      "routes": [
+        {
+          "id": "D055",
+          "source_record": 55,
+          "service": "fastly.net",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        }
+      ]
+    },
+    {
+      "service": "pinterest.com",
+      "routes": [
+        {
+          "id": "D057",
+          "source_record": 57,
+          "service": "pinterest.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D058",
+          "source_record": 58,
+          "service": "pinterest.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        },
+        {
+          "id": "D059",
+          "source_record": 59,
+          "service": "pinterest.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D060",
+          "source_record": 60,
+          "service": "pinterest.com",
+          "type": "AR4",
+          "raw_route": "1 time challenge to external device",
+          "raw_paper_route": "1 time challenge to external device"
+        }
+      ]
+    },
+    {
+      "service": "digicert.com",
+      "routes": [
+        {
+          "id": "D062",
+          "source_record": 62,
+          "service": "digicert.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        }
+      ]
+    },
+    {
+      "service": "yahoo.com",
+      "routes": [
+        {
+          "id": "D064",
+          "source_record": 64,
+          "service": "yahoo.com",
+          "type": "AR4",
+          "raw_route": "1 time challenge to external device",
+          "raw_paper_route": "1 time challenge to external device"
+        },
+        {
+          "id": "D065",
+          "source_record": 65,
+          "service": "yahoo.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        },
+        {
+          "id": "D066",
+          "source_record": 66,
+          "service": "yahoo.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D067",
+          "source_record": 67,
+          "service": "yahoo.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D068",
+          "source_record": 68,
+          "service": "yahoo.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D069",
+          "source_record": 69,
+          "service": "yahoo.com",
+          "type": "AR7",
+          "raw_route": "SSO access with alternate contact",
+          "raw_paper_route": "SSO access with alternate contact"
+        },
+        {
+          "id": "D070",
+          "source_record": 70,
+          "service": "yahoo.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        }
+      ]
+    },
+    {
+      "service": "adobe.com",
+      "routes": [
+        {
+          "id": "D072",
+          "source_record": 72,
+          "service": "adobe.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D073",
+          "source_record": 73,
+          "service": "adobe.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D074",
+          "source_record": 74,
+          "service": "adobe.com",
+          "type": "AR3",
+          "raw_route": "1 time challenge to alternate contact(s)",
+          "raw_paper_route": "1 time challenge to alternate contact(s)"
+        },
+        {
+          "id": "D075",
+          "source_record": 75,
+          "service": "adobe.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D076",
+          "source_record": 76,
+          "service": "adobe.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        },
+        {
+          "id": "D077",
+          "source_record": 77,
+          "service": "adobe.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        }
+      ]
+    },
+    {
+      "service": "vimeo.com",
+      "routes": [
+        {
+          "id": "D079",
+          "source_record": 79,
+          "service": "vimeo.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D080",
+          "source_record": 80,
+          "service": "vimeo.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        }
+      ]
+    },
+    {
+      "service": "spotify.com",
+      "routes": [
+        {
+          "id": "D082",
+          "source_record": 82,
+          "service": "spotify.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D083",
+          "source_record": 83,
+          "service": "spotify.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        }
+      ]
+    },
+    {
+      "service": "bit.ly",
+      "routes": [
+        {
+          "id": "D085",
+          "source_record": 85,
+          "service": "bit.ly",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        },
+        {
+          "id": "D086",
+          "source_record": 86,
+          "service": "bit.ly",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        }
+      ]
+    },
+    {
+      "service": "wordpress.com",
+      "routes": [
+        {
+          "id": "D088",
+          "source_record": 88,
+          "service": "wordpress.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D089",
+          "source_record": 89,
+          "service": "wordpress.com",
+          "type": "AR5",
+          "raw_route": "SSO access with any contact",
+          "raw_paper_route": "SSO access with any contact"
+        },
+        {
+          "id": "D090",
+          "source_record": 90,
+          "service": "wordpress.com",
+          "type": "AR6",
+          "raw_route": "SSO access with primary contact",
+          "raw_paper_route": "SSO access with primary contact"
+        }
+      ]
+    },
+    {
+      "service": "roblox.com",
+      "routes": [
+        {
+          "id": "D092",
+          "source_record": 92,
+          "service": "roblox.com",
+          "type": "AR8",
+          "raw_route": "Passkey",
+          "raw_paper_route": "Passkey"
+        },
+        {
+          "id": "D093",
+          "source_record": 93,
+          "service": "roblox.com",
+          "type": "AR4",
+          "raw_route": "1 time challenge to external device",
+          "raw_paper_route": "1 time challenge to external device"
+        },
+        {
+          "id": "D094",
+          "source_record": 94,
+          "service": "roblox.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        }
+      ]
+    },
+    {
+      "service": "wikipedia.com",
+      "routes": [
+        {
+          "id": "D096",
+          "source_record": 96,
+          "service": "wikipedia.com",
+          "type": "AR2",
+          "raw_route": "1 time challenge to primary contact",
+          "raw_paper_route": "1 time challenge to primary contact"
+        },
+        {
+          "id": "D097",
+          "source_record": 97,
+          "service": "wikipedia.com",
+          "type": "AR9",
+          "raw_route": "Saved Bearer Token",
+          "raw_paper_route": "Saved Bearer Token"
+        }
+      ]
+    }
+  ],
+  "all_discovery": [
+    {
+      "id": "D001",
+      "source_record": 1,
+      "service": "google.com",
+      "type": "AR11",
+      "raw_route": "Old password",
+      "raw_paper_route": "Old password"
+    },
+    {
+      "id": "D002",
+      "source_record": 2,
+      "service": "google.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D003",
+      "source_record": 3,
+      "service": "google.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D004",
+      "source_record": 4,
+      "service": "google.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D005",
+      "source_record": 5,
+      "service": "google.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D006",
+      "source_record": 6,
+      "service": "google.com",
+      "type": "AR4",
+      "raw_route": "1 time challenge to external device",
+      "raw_paper_route": "1 time challenge to external device"
+    },
+    {
+      "id": "D007",
+      "source_record": 7,
+      "service": "microsoft.com",
+      "type": "AR4",
+      "raw_route": "1 time challenge to external device",
+      "raw_paper_route": "1 time challenge to external device"
+    },
+    {
+      "id": "D008",
+      "source_record": 8,
+      "service": "microsoft.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D009",
+      "source_record": 9,
+      "service": "microsoft.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D010",
+      "source_record": 10,
+      "service": "microsoft.com",
+      "type": "AR10",
+      "raw_route": "Recovery Code",
+      "raw_paper_route": "Recovery Code"
+    },
+    {
+      "id": "D011",
+      "source_record": 11,
+      "service": "microsoft.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D012",
+      "source_record": 12,
+      "service": "microsoft.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D013",
+      "source_record": 13,
+      "service": "microsoft.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D014",
+      "source_record": 14,
+      "service": "apple.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D015",
+      "source_record": 15,
+      "service": "apple.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D016",
+      "source_record": 16,
+      "service": "apple.com",
+      "type": "AR4",
+      "raw_route": "1 time challenge to external device",
+      "raw_paper_route": "1 time challenge to external device"
+    },
+    {
+      "id": "D017",
+      "source_record": 17,
+      "service": "apple.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to trusted phone number",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D018",
+      "source_record": 18,
+      "service": "apple.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D019",
+      "source_record": 19,
+      "service": "apple.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D020",
+      "source_record": 20,
+      "service": "apple.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D021",
+      "source_record": 21,
+      "service": "facebook.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D022",
+      "source_record": 22,
+      "service": "facebook.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D023",
+      "source_record": 23,
+      "service": "facebook.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D024",
+      "source_record": 24,
+      "service": "facebook.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D025",
+      "source_record": 25,
+      "service": "facebook.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D026",
+      "source_record": 26,
+      "service": "twitter.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D027",
+      "source_record": 27,
+      "service": "twitter.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D028",
+      "source_record": 28,
+      "service": "twitter.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D029",
+      "source_record": 29,
+      "service": "twitter.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D030",
+      "source_record": 30,
+      "service": "twitter.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D031",
+      "source_record": 31,
+      "service": "twitter.com",
+      "type": "AR1",
+      "raw_route": "Primary Contact/Username/Alternate Contact/Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D032",
+      "source_record": 32,
+      "service": "instagram.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D033",
+      "source_record": 33,
+      "service": "instagram.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D034",
+      "source_record": 34,
+      "service": "instagram.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D035",
+      "source_record": 35,
+      "service": "instagram.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D036",
+      "source_record": 36,
+      "service": "instagram.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D037",
+      "source_record": 37,
+      "service": "cloudflare.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D038",
+      "source_record": 38,
+      "service": "cloudflare.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D039",
+      "source_record": 39,
+      "service": "cloudflare.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D040",
+      "source_record": 40,
+      "service": "linkedin.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D041",
+      "source_record": 41,
+      "service": "linkedin.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D042",
+      "source_record": 42,
+      "service": "linkedin.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D043",
+      "source_record": 43,
+      "service": "linkedin.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D044",
+      "source_record": 44,
+      "service": "linkedin.com",
+      "type": "AR7",
+      "raw_route": "SSO access with alternate contact",
+      "raw_paper_route": "SSO access with alternate contact"
+    },
+    {
+      "id": "D045",
+      "source_record": 45,
+      "service": "linkedin.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D046",
+      "source_record": 46,
+      "service": "linkedin.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D047",
+      "source_record": 47,
+      "service": "github.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D048",
+      "source_record": 48,
+      "service": "github.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D049",
+      "source_record": 49,
+      "service": "github.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D050",
+      "source_record": 50,
+      "service": "github.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D051",
+      "source_record": 51,
+      "service": "github.com",
+      "type": "AR7",
+      "raw_route": "SSO access with alternate contact",
+      "raw_paper_route": "SSO access with alternate contact"
+    },
+    {
+      "id": "D052",
+      "source_record": 52,
+      "service": "github.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D053",
+      "source_record": 53,
+      "service": "github.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D054",
+      "source_record": 54,
+      "service": "fastly.net",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D055",
+      "source_record": 55,
+      "service": "fastly.net",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D056",
+      "source_record": 56,
+      "service": "pinterest.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D057",
+      "source_record": 57,
+      "service": "pinterest.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D058",
+      "source_record": 58,
+      "service": "pinterest.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D059",
+      "source_record": 59,
+      "service": "pinterest.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D060",
+      "source_record": 60,
+      "service": "pinterest.com",
+      "type": "AR4",
+      "raw_route": "1 time challenge to external device",
+      "raw_paper_route": "1 time challenge to external device"
+    },
+    {
+      "id": "D061",
+      "source_record": 61,
+      "service": "digicert.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D062",
+      "source_record": 62,
+      "service": "digicert.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D063",
+      "source_record": 63,
+      "service": "yahoo.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D064",
+      "source_record": 64,
+      "service": "yahoo.com",
+      "type": "AR4",
+      "raw_route": "1 time challenge to external device",
+      "raw_paper_route": "1 time challenge to external device"
+    },
+    {
+      "id": "D065",
+      "source_record": 65,
+      "service": "yahoo.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D066",
+      "source_record": 66,
+      "service": "yahoo.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D067",
+      "source_record": 67,
+      "service": "yahoo.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D068",
+      "source_record": 68,
+      "service": "yahoo.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D069",
+      "source_record": 69,
+      "service": "yahoo.com",
+      "type": "AR7",
+      "raw_route": "SSO access with alternate contact",
+      "raw_paper_route": "SSO access with alternate contact"
+    },
+    {
+      "id": "D070",
+      "source_record": 70,
+      "service": "yahoo.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D071",
+      "source_record": 71,
+      "service": "adobe.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D072",
+      "source_record": 72,
+      "service": "adobe.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D073",
+      "source_record": 73,
+      "service": "adobe.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D074",
+      "source_record": 74,
+      "service": "adobe.com",
+      "type": "AR3",
+      "raw_route": "1 time challenge to alternate contact(s)",
+      "raw_paper_route": "1 time challenge to alternate contact(s)"
+    },
+    {
+      "id": "D075",
+      "source_record": 75,
+      "service": "adobe.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D076",
+      "source_record": 76,
+      "service": "adobe.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    },
+    {
+      "id": "D077",
+      "source_record": 77,
+      "service": "adobe.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D078",
+      "source_record": 78,
+      "service": "vimeo.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D079",
+      "source_record": 79,
+      "service": "vimeo.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D080",
+      "source_record": 80,
+      "service": "vimeo.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D081",
+      "source_record": 81,
+      "service": "spotify.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D082",
+      "source_record": 82,
+      "service": "spotify.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D083",
+      "source_record": 83,
+      "service": "spotify.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D084",
+      "source_record": 84,
+      "service": "bit.ly",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D085",
+      "source_record": 85,
+      "service": "bit.ly",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D086",
+      "source_record": 86,
+      "service": "bit.ly",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D087",
+      "source_record": 87,
+      "service": "wordpress.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D088",
+      "source_record": 88,
+      "service": "wordpress.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D089",
+      "source_record": 89,
+      "service": "wordpress.com",
+      "type": "AR5",
+      "raw_route": "SSO access with any contact",
+      "raw_paper_route": "SSO access with any contact"
+    },
+    {
+      "id": "D090",
+      "source_record": 90,
+      "service": "wordpress.com",
+      "type": "AR6",
+      "raw_route": "SSO access with primary contact",
+      "raw_paper_route": "SSO access with primary contact"
+    },
+    {
+      "id": "D091",
+      "source_record": 91,
+      "service": "roblox.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D092",
+      "source_record": 92,
+      "service": "roblox.com",
+      "type": "AR8",
+      "raw_route": "Passkey",
+      "raw_paper_route": "Passkey"
+    },
+    {
+      "id": "D093",
+      "source_record": 93,
+      "service": "roblox.com",
+      "type": "AR4",
+      "raw_route": "1 time challenge to external device",
+      "raw_paper_route": "1 time challenge to external device"
+    },
+    {
+      "id": "D094",
+      "source_record": 94,
+      "service": "roblox.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D095",
+      "source_record": 95,
+      "service": "wikipedia.com",
+      "type": "AR1",
+      "raw_route": "Password",
+      "raw_paper_route": "Password"
+    },
+    {
+      "id": "D096",
+      "source_record": 96,
+      "service": "wikipedia.com",
+      "type": "AR2",
+      "raw_route": "1 time challenge to primary contact",
+      "raw_paper_route": "1 time challenge to primary contact"
+    },
+    {
+      "id": "D097",
+      "source_record": 97,
+      "service": "wikipedia.com",
+      "type": "AR9",
+      "raw_route": "Saved Bearer Token",
+      "raw_paper_route": "Saved Bearer Token"
+    }
+  ],
+  "historical_tests": [
+    {
+      "id": "T001",
+      "raw_service": "adobe.com",
+      "service": "adobe.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "adobe.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T002",
+      "raw_service": "apple.com",
+      "service": "apple.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "apple.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "Simply asks to change password on device",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T003",
+      "raw_service": "apple.com",
+      "service": "apple.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "apple.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "Password change",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "Simply asks to change password on device",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T004",
+      "raw_service": "bit.ly",
+      "service": "bit.ly",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "bit.ly",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T005",
+      "raw_service": "cloudflare.com",
+      "service": "cloudflare.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "cloudflare.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T006",
+      "raw_service": "digicert.com",
+      "service": "digicert.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "digicert.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T007",
+      "raw_service": "facebook.com",
+      "service": "facebook.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "facebook.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T008",
+      "raw_service": "fastly.net",
+      "service": "fastly.net",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "fastly.net",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "NA",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "NA",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T009",
+      "raw_service": "github.com",
+      "service": "github.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "github.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T010",
+      "raw_service": "instagram.com",
+      "service": "instagram.com",
+      "type": "AR2",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "instagram.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "Notification will always send to original primary email, even if it has been changed multiple times.",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "Just tells you to review contacts in accounts center.",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T011",
+      "raw_service": "linkedin.com",
+      "service": "linkedin.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "linkedin.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "Invalidates sessions",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T012",
+      "raw_service": "microsoft.com",
+      "service": "microsoft.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "microsoft.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "Redirects to a security log. Says to click on activity that is suspicious. However, if activity is on a known network or known session, or remediation wizard was already used, then it won't let you remediate again. This is a common scenario in interpersonal abuse settings.",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T013",
+      "raw_service": "pinterest.com",
+      "service": "pinterest.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "pinterest.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T014",
+      "raw_service": "roblox.com",
+      "service": "roblox.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "roblox.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T015",
+      "raw_service": "spotify.com",
+      "service": "spotify.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "spotify.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T016",
+      "raw_service": "twitter.com",
+      "service": "twitter.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "twitter.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T017",
+      "raw_service": "vimeo.com",
+      "service": "vimeo.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "vimeo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "NA",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T018",
+      "raw_service": "wikipedia.com",
+      "service": "wikipedia.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "wikipedia.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "NA",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T019",
+      "raw_service": "wordpress.com",
+      "service": "wordpress.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "wordpress.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "NA",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T020",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR2",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to primary contact",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T021",
+      "raw_service": "adobe.com",
+      "service": "adobe.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "adobe.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "Invalidates sessions",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T022",
+      "raw_service": "facebook.com",
+      "service": "facebook.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "facebook.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T023",
+      "raw_service": "github.com",
+      "service": "github.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "github.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "Provides link",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T024",
+      "raw_service": "google.com",
+      "service": "google.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "google.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T025",
+      "raw_service": "instagram.com",
+      "service": "instagram.com",
+      "type": "AR3",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "instagram.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T026",
+      "raw_service": "linkedin.com",
+      "service": "linkedin.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "linkedin.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "Invalidates sessions",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T027",
+      "raw_service": "microsoft.com",
+      "service": "microsoft.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "microsoft.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T028",
+      "raw_service": "twitter.com",
+      "service": "twitter.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "twitter.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "It says change your phone number but then redirects to devices page --- incorrect assumption that all phone numbers are from devices, even tho VOIP is accepted.",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T029",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR3",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to alternate contact",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "Just gives a link to the security page.",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T030",
+      "raw_service": "apple.com",
+      "service": "apple.com",
+      "type": "AR4",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to external contact",
+        "Service": "apple.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T031",
+      "raw_service": "google.com",
+      "service": "google.com",
+      "type": "AR4",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to external contact",
+        "Service": "google.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T032",
+      "raw_service": "microsoft.com",
+      "service": "microsoft.com",
+      "type": "AR4",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to external contact",
+        "Service": "microsoft.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "N",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T033",
+      "raw_service": "pinterest.com",
+      "service": "pinterest.com",
+      "type": "AR4",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to external contact",
+        "Service": "pinterest.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T034",
+      "raw_service": "roblox.com",
+      "service": "roblox.com",
+      "type": "AR4",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to external contact",
+        "Service": "roblox.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T035",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR4",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "1 time challenge to external contact",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T036",
+      "raw_service": "adobe.com",
+      "service": "adobe.com",
+      "type": "AR5",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "adobe.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T037",
+      "raw_service": "github.com",
+      "service": "github.com",
+      "type": "AR5",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "github.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T038",
+      "raw_service": "facebook.com",
+      "service": "facebook.com",
+      "type": "AR5",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "facebook.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T039",
+      "raw_service": "instagram.com",
+      "service": "instagram.com",
+      "type": "AR5",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "instagram.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T040",
+      "raw_service": "pinterest.com",
+      "service": "pinterest.com",
+      "type": "AR5",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "pinterest.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T041",
+      "raw_service": "spotify.com",
+      "service": "spotify.com",
+      "type": "AR5",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "spotify.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T042",
+      "raw_service": "wordpress.com",
+      "service": "wordpress.com",
+      "type": "AR5",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with any account",
+        "Service": "wordpress.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T043",
+      "raw_service": "adobe.com",
+      "service": "adobe.com",
+      "type": "AR6",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "adobe.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T044",
+      "raw_service": "bit.ly",
+      "service": "bit.ly",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "bit.ly",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T045",
+      "raw_service": "cloudflare.com",
+      "service": "cloudflare.com",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "cloudflare.com",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T046",
+      "raw_service": "facebook.com",
+      "service": "facebook.com",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "facebook.com",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T047",
+      "raw_service": "github.com",
+      "service": "github.com",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "github.com",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T048",
+      "raw_service": "linkedin.com",
+      "service": "linkedin.com",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "linkedin.com",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T049",
+      "raw_service": "pinterest.com",
+      "service": "pinterest.com",
+      "type": "AR6",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "pinterest.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T050",
+      "raw_service": "twitter.com",
+      "service": "twitter.com",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "twitter.com",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T051",
+      "raw_service": "vimeo.com",
+      "service": "vimeo.com",
+      "type": "AR6",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "vimeo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "N",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "N",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T052",
+      "raw_service": "wordpress.com",
+      "service": "wordpress.com",
+      "type": "AR6",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "wordpress.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T053",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR6",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with primary contact",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "N",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "NA",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T054",
+      "raw_service": "linkedin.com",
+      "service": "linkedin.com",
+      "type": "AR7",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with alternate contact",
+        "Service": "linkedin.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T055",
+      "raw_service": "github.com",
+      "service": "github.com",
+      "type": "AR7",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with alternate contact",
+        "Service": "github.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T056",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR7",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "SSO access with alternate contact",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T057",
+      "raw_service": "adobe.com",
+      "service": "adobe.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "adobe.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T058",
+      "raw_service": "apple.com",
+      "service": "apple.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "apple.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T059",
+      "raw_service": "github.com",
+      "service": "github.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "github.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T060",
+      "raw_service": "google.com",
+      "service": "google.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "google.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T061",
+      "raw_service": "linkedin.com",
+      "service": "linkedin.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "linkedin.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T062",
+      "raw_service": "microsoft.com",
+      "service": "microsoft.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "microsoft.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "N",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T063",
+      "raw_service": "roblox.com",
+      "service": "roblox.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "roblox.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T064",
+      "raw_service": "twitter.com",
+      "service": "twitter.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "twitter.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T065",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR8",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Passkey access",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T066",
+      "raw_service": "adobe.com",
+      "service": "adobe.com",
+      "type": "AR9",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "adobe.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T067",
+      "raw_service": "apple.com",
+      "service": "apple.com",
+      "type": "AR9",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "apple.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T068",
+      "raw_service": "google.com",
+      "service": "google.com",
+      "type": "AR9",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "google.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "N",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T069",
+      "raw_service": "instagram.com",
+      "service": "instagram.com",
+      "type": "AR9",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "instagram.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "N",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T070",
+      "raw_service": "linkedin.com",
+      "service": "linkedin.com",
+      "type": "AR9",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "linkedin.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "N",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    },
+    {
+      "id": "T071",
+      "raw_service": "microsoft.com",
+      "service": "microsoft.com",
+      "type": "AR9",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "microsoft.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T072",
+      "raw_service": "wikipedia.org",
+      "service": "wikipedia.com",
+      "type": "AR9",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "wikipedia.org",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T073",
+      "raw_service": "yahoo.com",
+      "service": "yahoo.com",
+      "type": "AR9",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Saved bearer token access",
+        "Service": "yahoo.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "N",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "Y",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "Y",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T074",
+      "raw_service": "microsoft.com",
+      "service": "microsoft.com",
+      "type": "AR10",
+      "source_outcome": "N",
+      "raw_fields": {
+        "Access Route Type": "Recovery code access",
+        "Service": "microsoft.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "Y",
+        "Notes on disruption": "",
+        "Sends Notification?": "N",
+        "Notification Accurate?": "NA",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "NA",
+        "Guidance revokes default access route?": "NA",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "N"
+      }
+    },
+    {
+      "id": "T075",
+      "raw_service": "google.com",
+      "service": "google.com",
+      "type": "AR11",
+      "source_outcome": "Y",
+      "raw_fields": {
+        "Access Route Type": "Old password access",
+        "Service": "google.com",
+        "Stepthrough Config Works": "Y",
+        "Disrupts User Access?": "N",
+        "Notes on disruption": "",
+        "Sends Notification?": "Y",
+        "Notification Accurate?": "Y",
+        "Notes on Accuracy": "",
+        "Notification has Guidance?": "Y",
+        "Guidance revokes default access route?": "Y",
+        "Guidance blocks access route?": "N",
+        "Guidance Notes": "",
+        "Password change blocks access route?": "N",
+        "Ongoing access attack successful?": "Y"
+      }
+    }
+  ],
+  "aliases": {
+    "discovery_to_type": {
+      "Password": "AR1",
+      "1 time challenge to primary contact": "AR2",
+      "1 time challenge to alternate contact(s)": "AR3",
+      "1 time challenge to external device": "AR4",
+      "SSO access with any contact": "AR5",
+      "SSO access with primary contact": "AR6",
+      "SSO access with alternate contact": "AR7",
+      "Passkey": "AR8",
+      "Saved Bearer Token": "AR9",
+      "Recovery Code": "AR10",
+      "Old password": "AR11"
+    },
+    "testing_to_type": {
+      "1 time challenge to primary contact": "AR2",
+      "1 time challenge to alternate contact": "AR3",
+      "1 time challenge to external contact": "AR4",
+      "SSO access with any account": "AR5",
+      "SSO access with primary contact": "AR6",
+      "SSO access with alternate contact": "AR7",
+      "Passkey access": "AR8",
+      "Saved bearer token access": "AR9",
+      "Recovery code access": "AR10",
+      "Old password access": "AR11"
+    },
+    "service": {
+      "wikipedia.org": "wikipedia.com"
+    }
+  },
+  "ambiguous_variant_groups": [
+    {
+      "service": "apple.com",
+      "type": "AR2",
+      "discovery_count": 2,
+      "matching_test_count": 2,
+      "policy": "Group-level multiset reconciliation only; no guessed one-to-one variant link"
+    }
+  ],
+  "scenario_size_limit": 3,
+  "scope": "Cover route instances and unordered route pairs; does not certify security or higher-order behavior."
+}

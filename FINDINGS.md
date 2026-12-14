@@ -1,0 +1,15 @@
+# Route Pairs findings
+
+This extension turns the paper's suggestion to test combinations of access routes into a finite planning problem. It uses the author-released historical inventories, not new tests of live services. Each planned scenario may contain at most three non-password route instances from one service; it must cover every route instance and every unordered pair. Password-based target access stays outside this planning variable. The size limit and equal per-scenario cost are authored assumptions.
+
+Across 20 source services and75 non-password route instances, there are136 within-service pairs. Exact plans require60 scenarios in total. The preregistered greedy control requires65, while the pair-by-pair control requires138 (136 pairs plus two singleton checks). The75 single-route scenarios cover all route instances but no pair configurations. These are plan counts, not executed security tests, elapsed time or current vulnerability rates. Larger scenarios may take more setup effort; fewer scenarios do not establish lower wall-clock cost.
+
+Every exact plan covers all required vertices and pairs and meets an independent degree-incidence lower bound. For n≥3, each route must appear in at least ceil((n−1)/2) scenarios, and each scenario contains at most three routes; therefore at least ceil(n×ceil((n−1)/2)/3) scenarios are necessary. A matching plan proves optimality for every observed service size. Singleton/two-route cases are checked separately.
+
+The independent checker validates338 scenario rows across exact, greedy, pair-control and single-route plans, plus all source hashes and the original25-successful-route/14-service headline count. An unchanged fresh run is byte-identical, and all ten frozen inputs remain unchanged. Protocol7823435 and seal08ee207 preceded calculation; first86afc30 preserved before fresh86adc9a.
+
+Source reconciliation is explicit. Discovery has97 instances, including22 password variants; testing has75 non-password records. Wikipedia.org in testing maps to Wikipedia.com in discovery, while raw values stay intact. External-contact/device and SSO contact/account labels are canonicalized by a published alias map. Apple's two primary-contact instances remain a multiset-level match; no one-to-one variant association is invented. Contradictory/NA source boolean combinations are not silently corrected.
+
+This does not extend the paper's real-world attack findings to multiple simultaneous routes. Pair coverage does not certify account security, successful revocation, target usability, higher-order interaction detection or current service behavior. It guarantees only that a proposed checklist includes each abstract route pair at least once. The application labels checkmarks as plan-review status, never as executed test passes.
+
+No third-party accounts were created or tested, and no security settings changed. The practical output is an inspectable, exportable checklist for a researcher's owned test environment, with an explicit coverage certificate and source assumptions.

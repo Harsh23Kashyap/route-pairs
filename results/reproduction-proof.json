@@ -1,0 +1,7 @@
+{
+  "first_fresh_byte_identical": {
+    "analysis.json": true,
+    "independent-check.json": true
+  },
+  "ten_sealed_inputs_unchanged": true
+}

@@ -1,0 +1,12 @@
+{
+  "services_checked": 20,
+  "scenario_rows_checked": 338,
+  "all_vertex_and_pair_covers_verified": true,
+  "all_optima_match_independent_degree_incidence_bound": true,
+  "source_checksums_unchanged": true,
+  "historical_counts": {
+    "historical_success_routes": 25,
+    "historical_success_services": 14
+  },
+  "passed": true
+}
